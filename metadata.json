@@ -1,0 +1,6 @@
+{
+  "name": "AI Image Enhancer",
+  "description": "Offline AI Image Enhancer app for sharpening, upscaling, denoising, color correction, and photo enhancements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
